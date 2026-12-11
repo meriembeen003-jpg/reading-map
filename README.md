@@ -1,6 +1,6 @@
 # Reading map: consciousness and the universe
 
-A personal reading list. These are the books I have worked through on the nature of consciousness, time, quantum mechanics and the physical universe, grouped the way I hold them in my head. It is a map, not a review: I keep my own notes per book privately, in Arabic, and this file is the index to them.
+A personal reading list. These are the books I have read on the nature of consciousness, time, quantum mechanics and the physical universe, grouped the way I hold them in my head. It is a map, not a review: I keep my own notes per book privately, in Arabic, and this file is the index to them.
 
 Maintained by Badr Bouchrih.
 
@@ -47,4 +47,4 @@ Max Tegmark, two books. The mathematical-universe line: that the physical world 
 
 ## How I use this
 
-The notes behind each title are my own study notes, kept privately. Where a book changed how I read the next one, the notes say so. Nothing here is a summary of the books themselves, and no text from them is reproduced.
+The notes behind each title are my own reading notes, kept privately. Where a book changed how I read the next one, the notes say so. Nothing here is a summary of the books themselves, and no text from them is reproduced.
